@@ -1,0 +1,2 @@
+C:/Users/MY PC/Desktop/mobileapp/build/.cxx/debug/3t1v4g60/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/MY PC/Desktop/mobileapp/build/.cxx/debug/3t1v4g60/armeabi-v7a/CMakeFiles/rebuild_cache.dir
